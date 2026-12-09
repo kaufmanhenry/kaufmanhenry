@@ -1,11 +1,15 @@
 # Henry Kaufman
 
-Senior Design Engineer in Boston. I design product and ship the code behind it.
+Design Engineer in Boston. I design product and ship the code behind it.
 
 ## Now
 
-- **[Aspect](https://aspect.com)**: Aspect's first design hire. Right now I'm [porting Facet into WEM](https://kaufman.io/work/facet-to-wem), Aspect's 20-year-old flagship on Less, jQuery, and Knockout.js: foundation-first, a Figma-to-Less token pipeline, and no UX changes so existing users keep their muscle memory. Targeting a Q4 2026 release. Before that I designed and shipped [**Facet**](https://kaufman.io/work/facet), the design system behind WFX, including a semantic token layer that lets a rebrand ship without touching product code.
-- **[CoStudy](https://costudy.co)**: co-founded in 2019. A peer-evaluation platform for higher ed, used by thousands of students across a dozen universities. I own design, engineering, and the business calls. [Case study](https://kaufman.io/work/costudy).
+- **[Ashby](https://www.ashbyhq.com)**: design engineer, since December 2026.
+- **[CoStudy](https://costudy.co)**: co-founded in 2019. A peer-evaluation platform for higher ed, used by thousands of students across 9 universities. I own design, engineering, and the business calls. [Case study](https://kaufman.io/work/costudy).
+
+## Before
+
+- **[Aspect](https://aspect.com)** (2024–2026): Aspect's first design hire. I designed and shipped [**Facet**](https://kaufman.io/work/facet), the design system behind WFX, then [ported it into WEM](https://kaufman.io/work/facet-to-wem), Aspect's 20-year-old flagship on Less, jQuery, and Knockout.js. WEM now runs fully on Facet.
 
 ## Open source
 
@@ -16,4 +20,4 @@ Senior Design Engineer in Boston. I design product and ship the code behind it.
 
 ## Links
 
-[kaufman.io](https://kaufman.io) · [Resume](https://kaufman.io/resume) · [LinkedIn](https://linkedin.com/in/kaufmanhenry) · henry@kaufman.io
+[kaufman.io](https://kaufman.io) · [LinkedIn](https://linkedin.com/in/kaufmanhenry) · henry@kaufman.io
