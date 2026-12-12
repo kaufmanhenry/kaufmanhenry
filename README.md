@@ -1,23 +1,13 @@
 # Henry Kaufman
 
-Design Engineer in Boston. I design product and ship the code behind it.
+Design engineer in Boston. I design product and ship the code behind it.
 
-## Now
+I'm currently at [Ashby](https://www.ashbyhq.com). I also run [CoStudy](https://costudy.co), a peer-evaluation platform I co-founded in 2019. Before Ashby, I built [Facet](https://kaufman.io/work/facet), Aspect's design system, and then [brought it into a 20-year-old product](https://kaufman.io/work/facet-to-wem).
 
-- **[Ashby](https://www.ashbyhq.com)**: design engineer, since December 2026.
-- **[CoStudy](https://costudy.co)**: co-founded in 2019. A peer-evaluation platform for higher ed, used by thousands of students across 9 universities. I own design, engineering, and the business calls. [Case study](https://kaufman.io/work/costudy).
+### Side projects
 
-## Before
+- [Setlist](https://setlist.run): what you listened to on every run, synced to your pace
+- [thingsctl](https://github.com/kaufmanhenry/thingsctl): a CLI and MCP server for Things 3
+- [figma-token-export](https://github.com/kaufmanhenry/figma-token-export): a small Figma plugin that exports variables and styles to JSON
 
-- **[Aspect](https://aspect.com)** (2024–2026): Aspect's first design hire. I designed and shipped [**Facet**](https://kaufman.io/work/facet), the design system behind WFX, then [ported it into WEM](https://kaufman.io/work/facet-to-wem), Aspect's 20-year-old flagship on Less, jQuery, and Knockout.js. WEM now runs fully on Facet.
-
-## Open source
-
-- [**thingsctl**](https://github.com/kaufmanhenry/thingsctl): full-featured CLI and MCP server for Things 3 on macOS. Built for humans and AI agents.
-- [**figma-token-export**](https://github.com/kaufmanhenry/figma-token-export): Figma plugin that exports variables, text styles, and shadows to a single JSON file, with aliases and multi-mode values preserved. It powers Facet's token pipeline.
-- [**PromptBar**](https://github.com/kaufmanhenry/PromptBar): macOS menu bar app for managing prompt templates. SwiftUI + Core Data.
-- [**resonant**](https://resonant.kaufman.io): resonant breathing timer with gentle chimes.
-
-## Links
-
-[kaufman.io](https://kaufman.io) · [LinkedIn](https://linkedin.com/in/kaufmanhenry) · henry@kaufman.io
+More at [kaufman.io](https://kaufman.io), or say hi at henry@kaufman.io.
