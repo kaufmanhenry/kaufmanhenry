@@ -2,7 +2,7 @@
 
 Design engineer in Boston. I design product and ship the code behind it.
 
-I'm currently at [Ashby](https://www.ashbyhq.com). I also run [CoStudy](https://costudy.co), a peer-evaluation platform I co-founded in 2019. Before Ashby, I built [Facet](https://kaufman.io/work/facet), Aspect's design system, and then [brought it into a 20-year-old product](https://kaufman.io/work/facet-to-wem).
+Currently at [Ashby](https://www.ashbyhq.com). I also run [CoStudy](https://costudy.co), a peer-evaluation platform I co-founded in 2019. Before Ashby, I built [Facet](https://kaufman.io/work/facet), Aspect's design system, and then [brought it into a 20-year-old product](https://kaufman.io/work/facet-to-wem).
 
 ### Side projects
 
